@@ -1,1 +1,1 @@
-Language Packs
+Language Packs can be found here : [reducesearchindex > lang-pack](https://github.com/Dark1z/reducesearchindex/tree/lang-pack)
